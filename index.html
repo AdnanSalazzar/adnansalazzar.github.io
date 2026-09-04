@@ -1,185 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adnan Imranul Islam</title>
-<meta name="description" content="Adnan Imranul Islam — M1 Computer Science student at NAIST, 3D vision researcher.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adnan Imranul Islam</title>
+  <meta name="description" content="Personal homepage of Adnan Imranul Islam, 3D vision researcher." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <main class="container">
 
-<nav class="site-nav">
-  <div class="wrap">
-    <a href="#top" class="nav-name">Adnan Imranul Islam</a>
-    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#education">Education</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#achievements">Achievements</a></li>
-      <li><a href="#languages">Languages</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<main>
-
-  <header class="hero" id="top">
-    <div class="wrap">
+    <!-- ============== HEADER ============== -->
+    <header class="profile">
       <h1>Adnan Imranul Islam</h1>
-      <p class="title-line">M1 Computer Science student at NAIST (Nara Institute of Science and Technology), Japan — 3D Vision Researcher</p>
-      <p class="intro">I work on reconstructing 3D scenes from ordinary photographs — combining monocular depth estimation, 3D Gaussian Splatting, and sparse-view reconstruction to recover accurate 3D geometry without special sensors or camera pose data.</p>
-    </div>
-  </header>
+      <p class="affiliation">M1 student in Computer Science, NAIST (Nara Institute of Science and Technology), Japan.</p><p class="affiliation">BJT J3 (JLPT N3).</p>
+      <p class="contact">
+        <a href="mailto:adnanimranul005@gmail.com">Email</a>
+        &middot;
+        <a href="https://github.com/AdnanSalazzar" target="_blank" rel="noopener">GitHub</a>
+        &middot;
+        <a href="https://linkedin.com/in/adnanhikari" target="_blank" rel="noopener">LinkedIn</a>
+        &middot;
+        <a href="https://www.researchgate.net/profile/Adnan-Imranul-2" target="_blank" rel="noopener">ResearchGate</a>
+      </p>
+    </header>
 
-  <section id="education">
-    <div class="wrap">
-      <h2>Education</h2>
+    <!-- ============== ABOUT ============== -->
+    <section id="about">
+      <p>
+        I work on monocular depth estimation, 3D Gaussian Splatting, and sparse-view 3D reconstruction, affiliated with the Optical Media Interface Laboratory at NAIST. My current project, "Just Photos: 3D Reconstruction from Sparse Unposed Images," looks at how accurately 3D scenes can be reconstructed from a small number of ordinary, unposed photographs, without relying on special sensors or camera pose data.
+      </p>
+    </section>
 
-      <div class="entry">
-        <div class="entry-heading">
-          <span class="entry-title">M1, Computer Science — NAIST</span>
-          <span class="entry-date">Through September 2027</span>
-        </div>
-        <p class="entry-sub">Nara Institute of Science and Technology, Ikoma, Japan — Information Science, Optical Media Interface Laboratory</p>
-      </div>
+    <!-- ============== EDUCATION ============== -->
+    <section id="education">
+      <h2>🎓 Education</h2>
+      <ul class="plain-list">
+        <li><strong>Nara Institute of Science and Technology (NAIST)</strong>, Japan — M1 (Master's), Computer Science, Graduate School of Information Science, Optical Media Interface Laboratory — Oct 2025 – Oct 2027.</li>
+        <li><strong>Ahsanullah University of Science and Technology (AUST)</strong>, Bangladesh — BSc, Computer Science and Engineering — Mar 2020 – Mar 2024.</li>
+      </ul>
+    </section>
 
-      <div class="entry">
-        <div class="entry-heading">
-          <span class="entry-title">BSc, Computer Science — AUST</span>
-        </div>
-        <p class="entry-sub">Ahsanullah University of Science and Technology, Bangladesh</p>
-      </div>
-    </div>
-  </section>
+    <!-- ============== EXPERIENCE ============== -->
+    <section id="experience">
+      <h2>💼 Experience</h2>
+      <ul class="plain-list">
+        <li><strong>Aakel Inc.</strong> (Fukuoka, Japan) — Venture Life Challenge Internship: worked on Japan's abandoned plantation forest problem, proposing AI and satellite-imagery-based solutions for forest monitoring.</li>
+        <li><strong>ARCED Foundation / SoTLab</strong> — Data Analyst: presented live data to company leadership and international stakeholders (<a href="https://arced.foundation/adnan" target="_blank" rel="noopener">profile</a>).</li>
+        <li><strong>Mazeda Tech Ltd.</strong> — Back End &amp; Front End Developer: built features using .NET MAUI to make an application easier to navigate for elderly patients.</li>
+        <li><strong>iTransition</strong> — Software Developer Intern: built software using the MVC framework.</li>
+      </ul>
+    </section>
 
-  <section id="research">
-    <div class="wrap">
-      <h2>Research &amp; Lab</h2>
-      <p class="section-intro">Affiliated with the Optical Media Interface Laboratory at NAIST. My research focuses on monocular depth estimation, 3D Gaussian Splatting (3DGS), and sparse-view 3D reconstruction.</p>
+    <!-- ============== PUBLICATIONS ============== -->
+    <section id="publications">
+      <h2>📚 Publications</h2>
 
-      <div class="entry">
-        <div class="entry-heading">
-          <span class="entry-title">Just Photos: 3D Reconstruction from Sparse Unposed Images</span>
-        </div>
-        <p class="entry-desc">This project asks a simple question: how much of the 3D world can you rebuild from just a handful of ordinary photos, taken with a regular camera or phone, with no special equipment and no information about where each photo was taken from? Most 3D reconstruction methods rely on many carefully captured images or extra sensor data. This work aims to make accurate 3D reconstruction possible from far less — a small, casual set of photos — which would make 3D capture accessible to anyone with a camera, with applications ranging from cultural heritage preservation to everyday scene capture.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="publications">
-    <div class="wrap">
-      <h2>Publications</h2>
       <ul class="pub-list">
-        <li>Paper Title Placeholder — <span class="pub-venue">IEEE Conference Name, 2025</span></li>
-        <li>Paper Title Placeholder — <span class="pub-venue">Springer Journal/Conference Name, 2024</span></li>
-        <li>Paper Title Placeholder — <span class="pub-venue">Venue Name, Year</span></li>
+
+        <li class="pub">
+          <div class="pub-title">Optimized Deep Learning Approach for Accurate Poultry Disease Detection</div>
+          <div class="pub-authors"><strong>Adnan Islam Imranul</strong>, Mohammed Z. Waughfa, Ehfaz Faisal Mahee, et al., Md. Mehedi Kayser Chowdhury</div>
+          <div class="pub-venue">
+            <em>Book Chapter</em>, Oct 2025
+            <a href="https://www.researchgate.net/profile/Adnan-Imranul-2" target="_blank" rel="noopener">View</a>
+          </div>
+        </li>
+
+        <li class="pub">
+          <div class="pub-title">Diabetes Prediction: A Comprehensive Study Integrating Deep Learning and Machine Learning Approaches</div>
+          <div class="pub-authors">Mohammed Z. Waughfa, <strong>Adnan Islam Imranul</strong>, Syeda Samia Sultana, Sumaiya Siddiqua Mumu</div>
+          <div class="pub-venue">
+            <em>Conference Paper</em>, Jun 2025
+            <a href="https://www.researchgate.net/profile/Adnan-Imranul-2" target="_blank" rel="noopener">View</a>
+          </div>
+        </li>
+
+        <li class="pub">
+          <div class="pub-title">Deep Learning Approaches for Multi-target Weather Patterns Forecasting in Bangladesh</div>
+          <div class="pub-authors">Sumaiya Siddiqua Mumu, Syeda Samia Sultana, <strong>Adnan Islam Imranul</strong>, Mohammed Z. Waughfa</div>
+          <div class="pub-venue">
+            <em>Lecture Notes in Electrical Engineering</em>, Jan 2025
+            <a href="https://www.researchgate.net/profile/Adnan-Imranul-2" target="_blank" rel="noopener">View</a>
+          </div>
+        </li>
+
+        <li class="pub">
+          <div class="pub-title">Utilizing Squeeze-and-Excite Mechanisms and Voting Ensembles Technique for Coffee Leaf Disease Detection</div>
+          <div class="pub-authors"><strong>Adnan Islam Imranul</strong>, Mohammed Z. Waughfa, Mohima Ahmed Joyee</div>
+          <div class="pub-venue">
+            <em>Conference Paper</em>, Oct 2024
+            <a href="https://www.researchgate.net/profile/Adnan-Imranul-2" target="_blank" rel="noopener">View</a>
+          </div>
+        </li>
+
+        <li class="pub">
+          <div class="pub-title">Enhancing Chili Plant Disease Detection: A Comprehensive Ensemble Approach Utilizing Pre-Trained Deep Learning Models</div>
+          <div class="pub-authors"><strong>Adnan Islam Imranul</strong>, Mohammed Z. Waughfa, Tanvir Ahmed</div>
+          <div class="pub-venue">
+            <em>Conference Paper</em>, Sep 2024
+            <a href="https://www.researchgate.net/profile/Adnan-Imranul-2" target="_blank" rel="noopener">View</a>
+          </div>
+        </li>
+
       </ul>
-    </div>
-  </section>
+    </section>
 
-  <section id="experience">
-    <div class="wrap">
-      <h2>Experience</h2>
-
-      <div class="entry">
-        <div class="entry-heading">
-          <span class="entry-title">Aakel Inc. — Venture Life Challenge Internship</span>
-          <span class="entry-date">Fukuoka, Japan</span>
-        </div>
-        <p class="entry-desc">Worked on Japan's abandoned plantation forest problem, proposing AI and satellite-imagery-based solutions for forest monitoring.</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-heading">
-          <span class="entry-title">Mazeda Tech Ltd. — Back End &amp; Front End Developer</span>
-        </div>
-        <p class="entry-desc">Built features using .NET MAUI to make an application easier to navigate for elderly patients.</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-heading">
-          <span class="entry-title">iTransition — Software Developer Intern</span>
-        </div>
-        <p class="entry-desc">Built software using the MVC framework.</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-heading">
-          <span class="entry-title">ARCED Foundation / SoTLab — Data Analyst</span>
-        </div>
-        <p class="entry-desc">Presented live data to company leadership and international stakeholders.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="achievements">
-    <div class="wrap">
-      <h2>Scholarships &amp; Achievements</h2>
-      <ul class="achv-list">
-        <li>
-          <div class="achv-title">Panasonic Scholarship</div>
-          <div class="achv-sub">One of two awarded annually at NAIST</div>
-        </li>
-        <li>
-          <div class="achv-title">3rd place, Open Data Hackathon (OpenEPI) 2025</div>
-          <div class="achv-sub">Out of roughly 13,000 teams — <a href="https://www.openepi.io/articles/open-data-hackathon-2025" target="_blank" rel="noopener">openepi.io/articles/open-data-hackathon-2025</a></div>
-        </li>
+    <!-- ============== AWARDS ============== -->
+    <section id="awards">
+      <h2>🏆 Awards &amp; Achievements</h2>
+      <ul class="plain-list">
+        <li>KMMF (The Konosuke Matsushita Memorial Foundation) Scholarship — one of two awarded annually at NAIST.</li>
+        <li>3rd place out of ~13,000 teams, <a href="https://www.openepi.io/articles/open-data-hackathon-2025" target="_blank" rel="noopener">Open Data Hackathon (OpenEPI) 2025</a>.</li>
       </ul>
-    </div>
-  </section>
+    </section>
 
-  <section id="languages">
-    <div class="wrap">
-      <h2>Languages</h2>
-      <ul class="lang-list">
-        <li><span>English</span><span class="lang-level">Fluent</span></li>
-        <li><span>Japanese</span><span class="lang-level">BJT J3 (≈ JLPT N3)</span></li>
-        <li><span>Bangla</span><span class="lang-level">Native</span></li>
+    <!-- ============== LANGUAGES ============== -->
+    <section id="languages">
+      <h2>🌐 Languages</h2>
+      <ul class="plain-list">
+        <li>English</li>
+        <li>Japanese — BJT J3 (JLPT N3)</li>
+        <li>Bangla — Native</li>
       </ul>
-    </div>
-  </section>
+    </section>
 
-  <section id="contact">
-    <div class="wrap">
-      <h2>Contact</h2>
-      <ul class="contact-list">
-        <li>
-          <a href="mailto:adnanimranul005@gmail.com">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg>
-            adnanimranul005@gmail.com
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/AdnanSalazzar" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.35 4.68-4.58 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
-            github.com/AdnanSalazzar
-          </a>
-        </li>
-        <li>
-          <a href="https://linkedin.com/in/adnanhikari" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7"/><path d="M7 7v.01"/><path d="M11 17v-4a2 2 0 0 1 4 0v4"/><path d="M11 13v4"/></svg>
-            linkedin.com/in/adnanhikari
-          </a>
-        </li>
-      </ul>
-    </div>
-  </section>
+    <!-- ============== FOOTER ============== -->
+    <footer>
+      <p>&copy; Adnan Imranul Islam. Last updated September 2026.</p>
+    </footer>
 
-</main>
-
-<footer>
-  <div class="wrap">
-    &copy; <span id="year">2026</span> Adnan Imranul Islam
-  </div>
-</footer>
-
-<script src="script.js"></script>
+  </main>
 </body>
 </html>
